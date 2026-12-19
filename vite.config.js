@@ -6,7 +6,7 @@ import vueDevTools from 'vite-plugin-vue-devtools'
 
 // https://vite.dev/config/
 export default defineConfig({
-  base: process.env.GITHUB_PAGES === 'true' ? '/web-netart/' : '/',
+  base: '/web-netart/',
   plugins: [
     vue(),
     vueDevTools(),
