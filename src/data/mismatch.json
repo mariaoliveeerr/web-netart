@@ -1,0 +1,284 @@
+{
+  "peces": [
+    {
+      "id": "camigat2",
+      "nom": "Samarreta blanca amb estampat de gat Y2K",
+      "categoria": "parts-superiors",
+      "imatge": "/img/peces/camigat2.png",
+      "textAlt": "Samarreta blanca amb estampat de gat estil Y2K"
+    },
+    {
+      "id": "camisetarapero",
+      "nom": "Samarreta negra urbana estil raper Y2K",
+      "categoria": "parts-superiors",
+      "imatge": "/img/peces/camisetarapero.png",
+      "textAlt": "Samarreta negra d'estil raper Y2K"
+    },
+    {
+      "id": "camjisetabatman",
+      "nom": "Samarreta gràfica de Batman retro",
+      "categoria": "parts-superiors",
+      "imatge": "/img/peces/camjisetabatman.png",
+      "textAlt": "Samarreta estampada de Batman"
+    },
+    {
+      "id": "jacketadidas",
+      "nom": "Jaqueta esportiva estil Adidas retro",
+      "categoria": "parts-superiors",
+      "imatge": "/img/peces/jacketadidas.png",
+      "textAlt": "Jaqueta esportiva estil Adidas"
+    },
+    {
+      "id": "jacketgroc",
+      "nom": "Jaqueta groga desgastada amb estil streetwear",
+      "categoria": "parts-superiors",
+      "imatge": "/img/peces/jacketgroc.png",
+      "textAlt": "Jaqueta groga d'estil urbà"
+    },
+    {
+      "id": "jacketmoto",
+      "nom": "Jaqueta texana estil moto Y2K",
+      "categoria": "parts-superiors",
+      "imatge": "/img/peces/jacketmoto.png",
+      "textAlt": "Jaqueta texana estil moto Y2K"
+    },
+    {
+      "id": "jadoredior",
+      "nom": "Top negre amb estampat J'Adore",
+      "categoria": "parts-superiors",
+      "imatge": "/img/peces/jadoredior.png",
+      "textAlt": "Top negre amb lletres J'Adore"
+    },
+    {
+      "id": "samarretaart",
+      "nom": "Samarreta estampada artística multicolor",
+      "categoria": "parts-superiors",
+      "imatge": "/img/peces/samarretaart.png",
+      "textAlt": "Samarreta amb estampat artístic"
+    },
+    {
+      "id": "samarretahalftone",
+      "nom": "Samarreta amb gràfic estil halftone Y2K",
+      "categoria": "parts-superiors",
+      "imatge": "/img/peces/samarretahalftone.png",
+      "textAlt": "Samarreta amb estampat halftone"
+    },
+    {
+      "id": "sudaderarosa",
+      "nom": "Dessuadora rosa amb estètica Y2K",
+      "categoria": "parts-superiors",
+      "imatge": "/img/peces/sudaderarosa.png",
+      "textAlt": "Dessuadora rosa estil Y2K"
+    },
+    {
+      "id": "sudaderauk",
+      "nom": "Dessuadora gràfica estil UK streetwear",
+      "categoria": "parts-superiors",
+      "imatge": "/img/peces/sudaderauk.png",
+      "textAlt": "Dessuadora estil UK"
+    },
+    {
+      "id": "topdeftones",
+      "nom": "Top musical inspirat en Deftones",
+      "categoria": "parts-superiors",
+      "imatge": "/img/peces/topdeftones.png",
+      "textAlt": "Top amb gràfic inspirat en Deftones"
+    },
+    {
+      "id": "topdiesel",
+      "nom": "Top de punt estil Diesel Y2K",
+      "categoria": "parts-superiors",
+      "imatge": "/img/peces/topdiesel.png",
+      "textAlt": "Top estil Diesel Y2K"
+    },
+    {
+      "id": "topnegre",
+      "nom": "Top negre ajustat fàcil de combinar",
+      "categoria": "parts-superiors",
+      "imatge": "/img/peces/topnegre.png",
+      "textAlt": "Top negre bàsic"
+    },
+    {
+      "id": "falda1",
+      "nom": "Faldilla curta Y2K per a looks atrevits",
+      "categoria": "parts-inferiors",
+      "imatge": "/img/peces/falda1.png",
+      "textAlt": "Faldilla estil Y2K número 1"
+    },
+    {
+      "id": "falda2",
+      "nom": "Faldilla d'estètica dosmilera amb caràcter",
+      "categoria": "parts-inferiors",
+      "imatge": "/img/peces/falda2.png",
+      "textAlt": "Faldilla estil Y2K número 2"
+    },
+    {
+      "id": "falda3",
+      "nom": "Faldilla versàtil per a combinacions mismatch",
+      "categoria": "parts-inferiors",
+      "imatge": "/img/peces/falda3.png",
+      "textAlt": "Faldilla estil Y2K número 3"
+    },
+    {
+      "id": "faldaleopardo",
+      "nom": "Faldilla amb estampat de lleopard Y2K",
+      "categoria": "parts-inferiors",
+      "imatge": "/img/peces/faldaleopardo.png",
+      "textAlt": "Faldilla estampada de lleopard"
+    },
+    {
+      "id": "faldallarga",
+      "nom": "Faldilla llarga fluida amb aire retro",
+      "categoria": "parts-inferiors",
+      "imatge": "/img/peces/faldallarga.png",
+      "textAlt": "Faldilla llarga estil retro"
+    },
+    {
+      "id": "jorts",
+      "nom": "Pantalons curts texans estil jorts urbà",
+      "categoria": "parts-inferiors",
+      "imatge": "/img/peces/jorts.png",
+      "textAlt": "Jorts texans"
+    },
+    {
+      "id": "leopardopants",
+      "nom": "Pantalons amb estampat de lleopard atrevit",
+      "categoria": "parts-inferiors",
+      "imatge": "/img/peces/leopardopants.png",
+      "textAlt": "Pantalons estampat lleopard"
+    },
+    {
+      "id": "pantalonscargo",
+      "nom": "Pantalons cargo amples amb butxaques laterals",
+      "categoria": "parts-inferiors",
+      "imatge": "/img/peces/pantalonscargo.png",
+      "textAlt": "Pantalons cargo"
+    },
+    {
+      "id": "pantalonscreus",
+      "nom": "Pantalons amb detalls de creus Y2K",
+      "categoria": "parts-inferiors",
+      "imatge": "/img/peces/pantalonscreus.png",
+      "textAlt": "Pantalons amb creus"
+    },
+    {
+      "id": "pantcurtedhardy",
+      "nom": "Pantaló curt inspirat en Ed Hardy",
+      "categoria": "parts-inferiors",
+      "imatge": "/img/peces/pantcurtedhardy.png",
+      "textAlt": "Pantaló curt estil Ed Hardy"
+    },
+    {
+      "id": "pantcurtestrella",
+      "nom": "Pantaló curt amb detall d'estrella Y2K",
+      "categoria": "parts-inferiors",
+      "imatge": "/img/peces/pantcurtestrella.png",
+      "textAlt": "Pantaló curt amb estrella"
+    },
+    {
+      "id": "pantcurtzebra",
+      "nom": "Pantaló curt amb estampat de zebra",
+      "categoria": "parts-inferiors",
+      "imatge": "/img/peces/pantcurtzebra.png",
+      "textAlt": "Pantaló curt estampat de zebra"
+    },
+    {
+      "id": "pantsadidas",
+      "nom": "Pantalons esportius estil Adidas retro",
+      "categoria": "parts-inferiors",
+      "imatge": "/img/peces/pantsadidas.png",
+      "textAlt": "Pantalons esportius estil Adidas"
+    },
+    {
+      "id": "pantsllargsnegre",
+      "nom": "Pantalons llargs negres de tall còmode",
+      "categoria": "parts-inferiors",
+      "imatge": "/img/peces/pantsllargsnegre.png",
+      "textAlt": "Pantalons llargs negres"
+    },
+    {
+      "id": "pantspapallona",
+      "nom": "Pantalons amb motiu de papallona Y2K",
+      "categoria": "parts-inferiors",
+      "imatge": "/img/peces/pantspapallona.png",
+      "textAlt": "Pantalons amb papallona"
+    },
+    {
+      "id": "sup-zipper-rosa",
+      "nom": "Dessuadora amb cremallera rosa",
+      "categoria": "parts-superiors",
+      "imatge": "zipperrosa.png",
+      "textAlt": "Dessuadora rosa amb cremallera i caputxa"
+    },
+    {
+      "id": "sup-brat",
+      "nom": "Samarreta Brat Y2K",
+      "categoria": "parts-superiors",
+      "imatge": "camisetabrat.png",
+      "textAlt": "Samarreta blanca estampada estil Brat"
+    },
+    {
+      "id": "sup-jaqueta-vaquera",
+      "nom": "Jaqueta vaquera fosca",
+      "categoria": "parts-superiors",
+      "imatge": "jaquetavaquera.png",
+      "textAlt": "Jaqueta vaquera estil Y2K"
+    },
+    {
+      "id": "sup-edhardy",
+      "nom": "Samarreta tirants Ed Hardy",
+      "categoria": "parts-superiors",
+      "imatge": "samarretaedhardy.png",
+      "textAlt": "Samarreta de tirants blanca amb estampat de tigre"
+    },
+    {
+      "id": "sup-vintage",
+      "nom": "Samarreta màniga llarga vintage",
+      "categoria": "parts-superiors",
+      "imatge": "samarretavintage.png",
+      "textAlt": "Samarreta vintage en blanc i negre"
+    },
+    {
+      "id": "sup-vaquera",
+      "nom": "Samarreta vaquera entallada",
+      "categoria": "parts-superiors",
+      "imatge": "samarretavaquera.png",
+      "textAlt": "Samarreta vaquera negra de màniga curta"
+    },
+    {
+      "id": "inf-xandal-gris",
+      "nom": "Pantalons de xandall grisos",
+      "categoria": "parts-inferiors",
+      "imatge": "pantalons xandal.png",
+      "textAlt": "Pantalons de xandall grisos amples"
+    },
+    {
+      "id": "inf-faldavolants",
+      "nom": "Faldilla amb volants negra",
+      "categoria": "parts-inferiors",
+      "imatge": "faldavolants.png",
+      "textAlt": "Faldilla negra amb volants estil Y2K"
+    },
+    {
+      "id": "inf-xandal-rosa",
+      "nom": "Pantalons ratlles roses",
+      "categoria": "parts-inferiors",
+      "imatge": "pantsxandalrosa.png",
+      "textAlt": "Pantalons de ratlles roses i blanques"
+    },
+    {
+      "id": "inf-pantalocurt",
+      "nom": "Shorts texans desflecats",
+      "categoria": "parts-inferiors",
+      "imatge": "pantalocurt.png",
+      "textAlt": "Pantaló curt texà desflegat"
+    },
+    {
+      "id": "inf-leopardo",
+      "nom": "Pantalons estampat animal",
+      "categoria": "parts-inferiors",
+      "imatge": "xandalleopardo.png",
+      "textAlt": "Pantalons amples amb estampat animal"
+    }
+  ]
+}
