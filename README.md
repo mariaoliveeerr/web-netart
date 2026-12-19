@@ -190,11 +190,9 @@ npm run preview
 
 El projecte està preparat per publicar-se mitjançant GitHub Pages i Firebase Hosting.
 
-GitHub: [Afegir aquí l'enllaç del repositori]
+GitHub Pages: https://mariaoliveeerr.github.io/web-netart
 
-GitHub Pages: [Afegir aquí l'URL de la web]
-
-Firebase Hosting: [Afegir aquí l'URL de la web]
+Firebase Hosting: https://web-netart.web.app/armari
 
 🎨 Concepte
 
