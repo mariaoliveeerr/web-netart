@@ -165,7 +165,6 @@ Obrir la carpeta del projecte des d'un terminal.
 
 Instal·lar les dependències:
 
-```sh
 npm install
 
 Iniciar el servidor de desenvolupament:
@@ -192,7 +191,7 @@ El projecte està preparat per publicar-se mitjançant GitHub Pages i Firebase H
 
 GitHub Pages: https://mariaoliveeerr.github.io/web-netart
 
-Firebase Hosting: https://web-netart.web.app/armari
+Firebase Hosting: https://web-netart.web.app
 
 🎨 Concepte
 
