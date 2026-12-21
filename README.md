@@ -91,54 +91,6 @@ Control per activar i pausar les animacions.
 
 Navegació accessible mitjançant teclat.
 
-🛠️ Tecnologies utilitzades
-
-Vue 3: desenvolupament de la interfície i dels components.
-
-Vite: eina de desenvolupament i compilació del projecte.
-
-Vue Router: navegació entre les diferents seccions.
-
-Bootstrap 5: framework CSS per a l'estructura i el disseny.
-
-CSS3: personalització visual i adaptació responsive.
-
-GSAP: animacions i efectes interactius.
-
-JSON: emmagatzematge i organització de les peces de roba.
-
-📂 Estructura del projecte
-
-web-netart/
-├── public/
-│   └── img/
-│       └── peces/
-├── src/
-│   ├── assets/
-│   │   └── main.css
-│   ├── components/
-│   │   ├── Aleatori.vue
-│   │   ├── Cursor.vue
-│   │   ├── ModalAmpliar.vue
-│   │   ├── ModalBenvinguda.vue
-│   │   ├── ModalError.vue
-│   │   └── ModalMatch.vue
-│   ├── data/
-│   │   └── mismatch.json
-│   ├── router/
-│   │   └── index.js
-│   ├── views/
-│   │   ├── Armari.vue
-│   │   └── Provador.vue
-│   ├── accessibilitat.js
-│   ├── combinacionsError.js
-│   ├── imatges.js
-│   ├── App.vue
-│   └── main.js
-├── index.html
-├── package.json
-└── vite.config.js
-
 ♿ Accessibilitat i usabilitat
 
 El projecte incorpora diferents mesures per facilitar la interacció:
